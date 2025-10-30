@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Qualidade na Educação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* 🎨 Estilos Gerais */
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #e8f5e9; /* Fundo Verde Claro */
+            color: #212121;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #004d40; /* Verde Escuro */
+            text-align: center;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #004d40;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2e7d32; /* Verde Médio */
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        
+        /* 📊 Estilos para Mídia (Gráficos e Tabelas) */
+        .media-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .data-card {
+            background-color: #f1f8e9; /* Cor de fundo para as cartas */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        figure {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .data-img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #c8e6c9;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        figcaption {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 5px;
+        }
+        
+        /* 📝 Estilos para o Texto de Análise */
+        .texto-analise {
+            padding: 15px 0;
+            text-align: justify;
+        }
+
+        /* 📱 Responsividade Básica */
+        @media (min-width: 768px) {
+            .media-section {
+                flex-direction: row;
+            }
+            .data-card {
+                flex: 1; /* Distribui as cartas igualmente em telas maiores */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dashboard Interativo: Indicadores de Qualidade na Educação</h1>
+        
+        <section>
+            <h2>Análise de Desempenho e Metas</h2>
+            
+            <div class="texto-analise">
+                <p>A avaliação da Educação de Qualidade é um processo multifacetado, que vai além da simples proficiência. Os indicadores de desempenho, como o IDEB, nos permitem comparar os resultados atuais com as metas estabelecidas, expondo as áreas que exigem maior foco de políticas públicas.</p>
+                <p>Os dados apresentados abaixo, baseados em métricas de **Aprendizagem**, **Infraestrutura** e **Qualificação Docente**, mostram os desafios persistentes, especialmente na proficiência dos alunos, que se mantém aquém dos objetivos definidos para o desenvolvimento da Educação Básica.</p>
+            </div>
+        </section>
+
+        <section class="media-section">
+            
+            <div class="data-card">
+                <h2>Gráfico de Indicadores Chave</h2>
+                <figure>
+                    <img src="grafico.png" alt="Gráfico de Barras comparando Aprendizagem, Infraestrutura e Qualificação de Professores." class="data-img">
+                    <figcaption>Figura 1: Comparativo de Níveis de Qualidade por Dimensão (Escala 0-10).</figcaption>
+                </figure>
+            </div>
+
+            <div class="data-card">
+                <h2>Tabela de Resultados (IDEB)</h2>
+                <figure>
+                    <img src="tabela.png" alt="Tabela com o Resultado do IDEB 2021 e as Metas Projetadas por etapa de ensino." class="data-img">
+                    <figcaption>Figura 2: Resultado IDEB Brasil (2021) e Metas Projetadas, por Etapa.</figcaption>
+                </figure>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Próximos Passos</h2>
+            <p>A disparidade entre os resultados e as metas (visível na Tabela e no Gráfico) sinaliza que o investimento em formação continuada e o foco na recomposição da aprendizagem pós-período de crise são essenciais para reverter o quadro e alcançar os padrões de qualidade esperados para a próxima década.</p>
+        </section>
+
+    </div>
+</body>
+</html>
